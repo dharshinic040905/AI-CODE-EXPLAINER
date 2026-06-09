@@ -1,6 +1,6 @@
 import streamlit as st
 import google.generativeai as genai 
-genai.configure(api_key="AQ.Ab8RN6IdreLfbTT2MvnGmMO5L8yfO1DF0wBBNDzewHsr0RoaPg")
+genai.configure(api_key="")
 model = genai.GenerativeModel("gemini-2.5-flash")
 st.title("AI CODE EXPLAINER")
 prompt=st.text_input("Enter your questions :")
